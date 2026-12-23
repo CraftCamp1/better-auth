@@ -1,5 +1,11 @@
 # @better-auth/api-key
 
+## 1.7.32
+
+### Patch Changes
+
+- [#13502](https://github.com/better-auth/better-auth/pull/13502) [`7243d4f`](https://github.com/better-auth/better-auth/commit/7243d4fe2e1c6ab035609db7dbc86d1907601edb) Thanks [@asaf5767](https://github.com/asaf5767)! - API-key sessions for keys without an expiry now last for `session.expiresIn` seconds. Previously the mocked session treated that value as milliseconds, so a one-hour session expired after about four seconds.
+
 ## 1.7.31
 
 ## 1.7.30
